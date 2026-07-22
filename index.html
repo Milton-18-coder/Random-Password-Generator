@@ -1,16 +1,24 @@
+warning: in the working copy of 'index.html', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'script.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'style.css', LF will be replaced by CRLF the next time Git touches it
 <!DOCTYPE html>
 <html lang="en" data-theme="dark">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>AegisPass // Advanced Random Password Generator</title>
-    <meta name="description" content="Generate secure, custom, and cryptographically strong random passwords. Real-time strength analyzer, password history, and premium glassmorphic UI.">
+    <meta name="description"
+        content="Generate secure, custom, and cryptographically strong random passwords. Real-time strength analyzer, password history, and premium glassmorphic UI.">
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
     <!-- Background Animated Gradients -->
     <div class="bg-glow bg-glow-1"></div>
@@ -24,7 +32,8 @@
             <header class="app-header">
                 <div class="logo-area">
                     <div class="logo-icon">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                             <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
                             <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
                         </svg>
@@ -34,10 +43,11 @@
                         <p class="tagline">Cryptographically Secure Generator</p>
                     </div>
                 </div>
-                
+
                 <button id="theme-toggle" class="icon-button" aria-label="Toggle light/dark theme">
                     <!-- Sun Icon (hidden in dark theme) -->
-                    <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                         <circle cx="12" cy="12" r="5"></circle>
                         <line x1="12" y1="1" x2="12" y2="3"></line>
                         <line x1="12" y1="21" x2="12" y2="23"></line>
@@ -49,7 +59,8 @@
                         <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
                     </svg>
                     <!-- Moon Icon (hidden in light theme) -->
-                    <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                         <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
                     </svg>
                 </button>
@@ -58,11 +69,14 @@
             <!-- Password Display Area -->
             <section class="display-section">
                 <div class="display-wrapper">
-                    <input type="text" id="password-display" readonly placeholder="Click Generate" aria-label="Generated Password">
+                    <input type="text" id="password-display" readonly placeholder="Click Generate"
+                        aria-label="Generated Password">
                     <div class="display-actions">
                         <button id="copy-btn" class="action-btn" title="Copy to clipboard">
                             <span class="btn-icon">
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
                                     <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
                                     <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
                                 </svg>
@@ -71,7 +85,9 @@
                         </button>
                         <button id="regenerate-btn" class="action-btn primary" title="Generate New Password">
                             <span class="btn-icon spin-on-click">
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
                                     <path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67"></path>
                                 </svg>
                             </span>
@@ -105,7 +121,8 @@
                         <span id="length-val" class="length-bubble">16</span>
                     </div>
                     <div class="slider-wrapper">
-                        <input type="range" id="length-slider" min="6" max="64" value="16" class="slider" aria-label="Select Password Length">
+                        <input type="range" id="length-slider" min="6" max="64" value="16" class="slider"
+                            aria-label="Select Password Length">
                     </div>
                 </div>
 
@@ -160,7 +177,8 @@
                 <details class="advanced-settings">
                     <summary class="advanced-summary">
                         <span>Advanced Rules</span>
-                        <svg class="chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <svg class="chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                             <polyline points="6 9 12 15 18 9"></polyline>
                         </svg>
                     </summary>
@@ -203,13 +221,15 @@
             <section class="history-section">
                 <div class="history-header">
                     <div class="history-title-area">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="history-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="history-icon">
                             <circle cx="12" cy="12" r="10"></circle>
                             <polyline points="12 6 12 12 16 14"></polyline>
                         </svg>
                         <h2>Recent Passwords</h2>
                     </div>
-                    <button id="clear-history-btn" class="text-button" aria-label="Clear password history">Clear</button>
+                    <button id="clear-history-btn" class="text-button"
+                        aria-label="Clear password history">Clear</button>
                 </div>
                 <div id="history-list" class="history-list">
                     <p class="empty-history-text">No passwords generated yet.</p>
@@ -223,4 +243,5 @@
 
     <script src="script.js"></script>
 </body>
+
 </html>
